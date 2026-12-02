@@ -1,0 +1,808 @@
+
+## Section 1: Day 1 - Beginner - Working with Variables in Python to Manage Data
+  - Lecture 1: What you're going to get from this course
+  - Lecture 2: START HERE
+  - Lecture 3: Downloadable Resources and Tips for Taking the Course
+  - Lecture 4: Day 1 Goals: what we will make by the end of the day
+  - Lecture 5: DO NOT SKIP - Download and Setup PyCharm for Learning
+  - Lecture 6: Printing to the Console in Python
+  - Lecture 7: String Manipulation and Code Intelligence
+  - Lecture 8: The Python Input Function
+  - Lecture 9: Python Variables
+  - Lecture 10: Variable Naming
+  - Lecture 11: Day 1 Project: Band Name Generator
+  - Lecture 12: Congratulations! Well done!
+
+## Section 2: Day 2 - Beginner - Understanding Data Types and How to Manipulate Strings
+  - Lecture 13: Day 2 Goals: what we will make by the end of the day
+  - Lecture 14: Python Primitive Data Types
+  - Lecture 15: Type Error, Type Checking and Type Conversion
+  - Lecture 16: Mathematical Operations in Python
+  - Lecture 17: Number Manipulation and F Strings in Python
+  - Lecture 18: Day 2 Project: Tip Calculator
+  - Lecture 19: You are already in the top 50%
+
+## Section 3: Day 3 - Beginner - Control Flow and Logical Operators
+  - Lecture 20: Day 3 Goals: what we will make by the end of the day
+  - Lecture 21: Get Access to the Monthly App Brewery Newsletter
+  - Lecture 22: Control Flow with if / else and Conditional Operators
+  - Lecture 23: Introducing the Modulo
+  - Lecture 24: Nested if statements and elif statements
+  - Lecture 25: Multiple If Statements in Succession
+  - Lecture 26: Pizza Order Practice
+  - Lecture 27: Logical Operators
+  - Lecture 28: Day 3 Project: Treasure Island
+  - Lecture 29: Share and Show off your Project!
+
+## Section 4: Day 4 - Beginner - Randomisation and Python Lists
+  - Lecture 30: Day 4 Goals: what we will make by the end of the day
+  - Lecture 31: Random Module
+  - Lecture 32: Understanding the Offset and Appending Items to Lists
+  - Lecture 33: Who will pay the bill?
+  - Lecture 34: IndexErrors and Working with Nested Lists
+  - Lecture 35: Day 4 Project: Rock Paper Scissors
+  - Lecture 36: Programming is like going to the Gym
+
+## Section 5: Day 5 - Beginner - Python Loops
+  - Lecture 37: Day 5 Goals: what we will make by the end of the day
+  - Lecture 38: Using the for loop with Python Lists
+  - Lecture 39: Highest Score
+  - Lecture 40: for loops and the range() function
+  - Lecture 41: Day 5 Project: Create a Password Generator
+  - Lecture 42: Hard Work and Perseverance beats Raw Talent Every Time
+
+## Section 6: Day 6 - Beginner - Python Functions & Karel
+  - Lecture 43: Day 6 Goals: what we will make by the end of the day
+  - Lecture 44: Defining and Calling Python Functions
+  - Lecture 45: The Hurdles Loop Challenge
+  - Lecture 46: Indentation in Python
+  - Lecture 47: While Loops
+  - Lecture 48: Hurdles Challenge using While Loops
+  - Lecture 49: Jumping over Hurdles with Variable Heights
+  - Lecture 50: Final Project: Escaping the Maze
+  - Lecture 51: Why is this *so* Hard?! Can I really do this?
+
+## Section 7: Day 7 - Beginner - Hangman
+  - Lecture 52: Day 7 Goals: what we will make by the end of the day
+  - Lecture 53: How to break a Complex Problem down into a Flow Chart
+  - Lecture 54: Step 1 - Picking a Random Words and Checking Answers
+  - Lecture 55: Step 2 - Replacing Blanks with Guesses
+  - Lecture 56: Step 3 - Checking if the Player has Won
+  - Lecture 57: Step 4 - Keeping Track of the Player's Lives
+  - Lecture 58: Step 5 - Improving the User Experience
+  - Lecture 59: The Benefits of Daily Practice
+
+## Section 8: Day 8 - Beginner - Function Parameters & Caesar Cipher
+  - Lecture 60: Day 8 Goals: what we will make by the end of the day
+  - Lecture 61: Functions with Inputs
+  - Lecture 62: Positional vs. Keyword Arguments
+  - Lecture 63: Caesar Cipher Part 1 - Encryption
+  - Lecture 64: Caesar Cipher Part 2 - Decryption
+  - Lecture 65: Caesar Cipher Part 3 - Reorganising our Code
+  - Lecture 66: How You Can *Stay* Motivated
+
+## Section 9: Day 9 - Beginner - Dictionaries, Nesting and the Secret Auction
+  - Lecture 67: Day 9 Goals: what we will make by the end of the day
+  - Lecture 68: The Python Dictionary: Deep Dive
+  - Lecture 69: Nesting Lists and Dictionaries
+  - Lecture 70: The Secret Auction Program Instructions and Flow Chart
+  - Lecture 71: Motivation and the Accountability Trick
+
+## Section 10: Day 10 - Beginner - Functions with Outputs
+  - Lecture 72: Day 10 Goals: what we will make by the end of the day
+  - Lecture 73: Functions with Outputs
+  - Lecture 74: Multiple return values
+  - Lecture 75: Docstrings
+  - Lecture 76: The Calculator Project
+  - Lecture 77: How to Get a Good Night's Sleep
+
+## Section 11: Day 11 - Beginner - The Blackjack Capstone Project
+  - Lecture 78: Day 11 Goals: what we will make by the end of the day
+  - Lecture 79: Blackjack Program Requirements and Game Rules
+  - Lecture 80: Hint 4 & 5 Solution Walkthrough
+  - Lecture 81: Hint 6-8 Solution Walkthrough
+  - Lecture 82: Hint 9 Solution Walkthrough: Refactoring and calling calculate_score()
+  - Lecture 83: Hint 10-12 Solution Walkthrough
+  - Lecture 84: Hint 13 Solution Walkthrough
+  - Lecture 85: A Solid Foundation goes a Long Way
+
+## Section 12: Day 12  - Beginner - Scope & Number Guessing Game
+  - Lecture 86: Day 12 Goals: What we'll make by the end of the day
+  - Lecture 87: Namespaces: Local vs. Global Scope
+  - Lecture 88: Does Python Have Block Scope?
+  - Lecture 89: How to Modify a Global Variable
+  - Lecture 90: Python Constants and Global Scope
+  - Lecture 91: Introducing the Final Project: The Number Guessing Game
+  - Lecture 92: Solution & Walkthrough to the Number Guessing Game
+  - Lecture 93: Don't be too hard on yourself
+
+## Section 13: Day 13 - Beginner - Debugging: How to Find and Fix Errors in your Code
+  - Lecture 94: Describe the Problem
+  - Lecture 95: Reproduce the Bug
+  - Lecture 96: Play Computer and Evaluate Each Line
+  - Lecture 97: Fixing Errors and Watching for Red Underlines
+  - Lecture 98: Squash bugs with a print() Statement
+  - Lecture 99: Bringing out the BIG Gun: Using a Debugger
+  - Lecture 100: Final Debugging Tips
+  - Lecture 101: Building Confidence
+
+## Section 14: Day 14 - Beginner - Higher Lower Game Project
+  - Lecture 102: Introduction & Program Requirements for the Higher Lower Game
+  - Lecture 103: Solution & Walkthrough of the Higher Lower Game
+  - Lecture 104: Study Tip: Set Reminders in Your Calendar to Review
+
+## Section 15: Day 15 - Intermediate - Local Development Environment Setup & the Coffee Machine
+  - Lecture 105: Introduction & Requirements for the Coffee Machine Project
+  - Lecture 106: Solution & Walkthrough for the Coffee Machine Code
+  - Lecture 107: Location, Location, Location - Pavlov's Coding Corner
+
+## Section 16: Day 16  - Intermediate - Object Oriented Programming (OOP)
+  - Lecture 108: Why do we need OOP and how does it work?
+  - Lecture 109: How to use OOP: Classes and Objects
+  - Lecture 110: Constructing Objects and Accessing their Attributes and Methods
+  - Lecture 111: How to Add Python Packages and use PyPi
+  - Lecture 112: Practice Modifying Object Attributes and Calling Methods
+  - Lecture 113: Building the Coffee Machine in OOP
+  - Lecture 114: Walkthrough and Solution for the OOP Coffee Machine
+  - Lecture 115: Don't forget to review occasionally
+
+## Section 17: Day 17 - Intermediate - The Quiz Project & the Benefits of OOP
+  - Lecture 116: Day 17 Goals: what we will make by the end of the day
+  - Lecture 117: How to create your own Class in Python
+  - Lecture 118: Working with Attributes, Class Constructors and the __init__() Function
+  - Lecture 119: Adding Methods to a Class
+  - Lecture 120: Quiz Project Part 1: Creating the Question Class
+  - Lecture 121: Quiz Project Part 2: Creating the List of Question Objects from the Data
+  - Lecture 122: Quiz Project Part 3: The QuizBrain and the next_question() Method
+  - Lecture 123: Quiz Project Part 4: How to continue showing new Questions
+  - Lecture 124: Quiz Project Part 5: Checking Answers and Keeping Score
+  - Lecture 125: The Benefits of OOP: Use Open Trivia DB to Get New Questions
+  - Lecture 126: Run for that Bus!
+
+## Section 18: Day 18 - Intermediate - Turtle & the Graphical User Interface (GUI)
+  - Lecture 127: Day 18 Goals: what we will make by the end of the day
+  - Lecture 128: Understanding Turtle Graphics and How to use the Documentation
+  - Lecture 129: Turtle Challenge 1 - Draw a Square
+  - Lecture 130: Importing Modules, Installing Packages, and Working with Aliases
+  - Lecture 131: Turtle Challenge 2 - Draw a Dashed Line
+  - Lecture 132: Turtle Challenge 3 - Drawing Different Shapes
+  - Lecture 133: Turtle Challenge 4 - Generate a Random Walk
+  - Lecture 134: Python Tuples and How to Generate Random RGB Colours
+  - Lecture 135: Turtle Challenge 5 - Draw a Spirograph
+  - Lecture 136: The Hirst Painting Project Part 1 - How to Extract RGB Values from Images
+  - Lecture 137: The Hirst Painting Project Part 2 - Drawing the Dots
+  - Lecture 138: Space out your study sessions and stay consistent
+
+## Section 19: Day 19 - Intermediate - Instances, State and Higher Order Functions
+  - Lecture 139: Day 19 Goals: what we will make by the end of the day
+  - Lecture 140: Python Higher Order Functions & Event Listeners
+  - Lecture 141: Challenge: Make an Etch-A-Sketch App
+  - Lecture 142: Object State and Instances
+  - Lecture 143: Understanding the Turtle Coordinate System
+  - Lecture 144: Aaaand, we're off to the races!
+  - Lecture 145: Expand on the Solutions
+
+## Section 20: Day 20 - Intermediate - Build the Snake Game Part 1: Animation & Coordinates
+  - Lecture 146: Day 20 Goals: what we will make by the end of the day
+  - Lecture 147: Screen Setup and Creating a Snake Body
+  - Lecture 148: Animating the Snake Segments on Screen
+  - Lecture 149: Create a Snake Class & Move to OOP
+  - Lecture 150: How to Control the Snake with a Keypress
+  - Lecture 151: Programming is not Memorising
+
+## Section 21: Day 21 - Intermediate - Build the Snake Game Part 2: Inheritance & List Slicing
+  - Lecture 152: Day 21 Goals: what we will make by the end of the day
+  - Lecture 153: Class Inheritance
+  - Lecture 154: Detect Collisions with Food
+  - Lecture 155: Create a Scoreboard and Keep Score
+  - Lecture 156: Detect Collisions with the Wall
+  - Lecture 157: Detect Collisions with your own Tail
+  - Lecture 158: How to Slice Lists & Tuples in Python
+  - Lecture 159: Stay motivated by remembering the reason you signed up
+
+## Section 22: Day 22 - Intermediate - Build Pong: The Famous Arcade Game
+  - Lecture 160: Day 22 Goals: what you will make by the end of the day
+  - Lecture 161: Set up the Main Screen
+  - Lecture 162: Create a Paddle that responds to Key Presses
+  - Lecture 163: Write the Paddle Class and Create the Second Paddle
+  - Lecture 164: Write the Ball Class and Make the Ball Move
+  - Lecture 165: Add the Ball Bouncing Logic
+  - Lecture 166: How to Detect Collisions with the Paddle
+  - Lecture 167: How to Detect when the Ball goes Out of Bounds
+  - Lecture 168: Score Keeping and Changing the Ball Speed
+  - Lecture 169: Picturing fears: even the worst-case scenario is not so scary
+
+## Section 23: Day 23 - Intermediate - The Turtle Crossing Capstone Project
+  - Lecture 170: Day 23 Goals: what you will make by the end of the day
+  - Lecture 171: Choose Your Difficulty
+  - Lecture 172: How to use the Starter Code
+  - Lecture 173: Step 1 - Check out how the game play works
+  - Lecture 174: Step 2 - Break down the Problem
+  - Lecture 175: Solution to Step 3 - Create the Player Behaviour
+  - Lecture 176: Solution to Step 4 - Create the Car Behaviour
+  - Lecture 177: Solution to Step 5 - Detect when the Turtle collides with a Car *squish*
+  - Lecture 178: Solution to Step 6 - Detect when the Player has reached the other side
+  - Lecture 179: Solution to Step 7 - Add the Scoreboard and Game Over sequence
+  - Lecture 180: This course is not about typing out code
+
+## Section 24: Day 24 - Intermediate - Files, Directories and Paths
+  - Lecture 181: Day 24 Goals: what you will make by the end of the day
+  - Lecture 182: Add a High Score to the Snake Game
+  - Lecture 183: How to Open, Read, and Write to Files using the "with" Keyword
+  - Lecture 184: Challenge: Read and Write the High Score to a File in Snake
+  - Lecture 185: Understand Relative and Absolute File Paths
+  - Lecture 186: Introducing the Mail Merge Challenge
+  - Lecture 187: Solution & Walkthrough for the Mail Merge Project
+  - Lecture 188: What's the correct solution? What's the best answer? What's the right way?
+
+## Section 25: Day 25 - Intermediate - Working with CSV Data and the Pandas Library
+  - Lecture 189: Day 25 Goals: what we will make by the end of the day
+  - Lecture 190: Reading CSV Data in Python
+  - Lecture 191: DataFrames & Series: Working with Rows & Columns
+  - Lecture 192: The Great Squirrel Census Data Analysis (with Pandas!)
+  - Lecture 193: U.S. States Game Part 1: Setup
+  - Lecture 194: U.S. States Game Part 2: Challenge with .csv
+  - Lecture 195: U.S. States Game Part 3: Saving Data to .csv
+
+## Section 26: Day 26 - Intermediate - List Comprehension and the NATO Alphabet
+  - Lecture 196: Day 26 Goals: what you will make by the end of the day
+  - Lecture 197: How to Create Lists using List Comprehension
+  - Lecture 198: Apply List Comprehension to the U.S. States Game
+  - Lecture 199: How to use Dictionary Comprehension
+  - Lecture 200: How to Iterate over a Pandas DataFrame
+  - Lecture 201: Introducing the NATO Alphabet Project
+  - Lecture 202: Solution & Walkthrough for the NATO Alphabet Project
+
+## Section 27: Day 27 - Intermediate - Tkinter, *args, **kwargs and Creating GUI Programs
+  - Lecture 203: Day 27 Goals: what we will make by the end of the day
+  - Lecture 204: History of GUI and Introduction to Tkinter
+  - Lecture 205: Creating Windows and Labels with Tkinter
+  - Lecture 206: Setting Default Values for Optional Arguments inside a Function Header
+  - Lecture 207: *args: Many Positional Arguments
+  - Lecture 208: **kwargs: Many Keyword Arguments
+  - Lecture 209: Buttons, Entry, and Setting Component Options
+  - Lecture 210: Other Tkinter Widgets: Radiobuttons, Scales, Checkbuttons and more
+  - Lecture 211: Tkinter Layout Managers: pack(), place() and grid()
+  - Lecture 212: Mile to Kilometers Converter Project
+
+## Section 28: Day 28 - Intermediate - Tkinter, Dynamic Typing and the Pomodoro GUI Application
+  - Lecture 213: Day 28 Goals: what we will make by the end of the day
+  - Lecture 214: How to work with the Canvas Widget and Add Images to Tkinter
+  - Lecture 215: Challenge - Complete the Application's User Interface (UI)
+  - Lecture 216: Add a Count Down Mechanism
+  - Lecture 217: Dynamic Typing Explained
+  - Lecture 218: Setting Different Timer Sessions and Values
+  - Lecture 219: Adding Checkmarks and Resetting the Application
+
+## Section 29: Day 29 - Intermediate - Building a Password Manager GUI App with Tkinter
+  - Lecture 220: Day 29 Goals: what we will make by the end of the day
+  - Lecture 221: Challenge 1 - Working with Images and Setting up the Canvas
+  - Lecture 222: Challenge 2 - Use grid() and columnspan to Complete the User Interface
+  - Lecture 223: Solution to the Creating the Grid Layout
+  - Lecture 224: Challenge 3 - Saving Data to File
+  - Lecture 225: Dialog Boxes and Pop-Ups in Tkinter
+  - Lecture 226: Generate a Password & Copy it to the Clipboard
+
+## Section 30: Day 30 - Intermediate - Errors, Exceptions and JSON Data: Improving the Password
+  - Lecture 227: Day 30 Goals: what you will make by the end of the day
+  - Lecture 228: Catching Exceptions: The try catch except finally Pattern
+  - Lecture 229: Raising your own Exceptions
+  - Lecture 230: Code Exercise: Exception Handling in the NATO Phonetic Alphabet Project
+  - Lecture 231: Write, read and update JSON data in the Password Manager
+  - Lecture 232: Challenge 1 - Handling Exceptions in the Password Manager
+  - Lecture 233: Challenge 2 - Search for a Website in the Password Manager
+
+## Section 31: Day 31 - Intermediate - Flash Card App Capstone Project
+  - Lecture 234: Day 31 Goals: what you will make by the end of the day
+  - Lecture 235: Step 1 - Create the User Interface (UI) with Tkinter
+  - Lecture 236: Solution & Walkthrough for Creating the UI
+  - Lecture 237: Step 2 - Create New Flash Cards
+  - Lecture 238: Solution & Walkthrough for Creating New Flash Cards
+  - Lecture 239: Step 3 - Flip the Cards!
+  - Lecture 240: Solution & Walkthrough for Flipping Cards
+  - Lecture 241: Step 4 - Save Your Progress
+  - Lecture 242: Solution & Walkthrough for Saving Progress
+
+## Section 32: Day 32 - Intermediate+ Send Email (smtplib) & Manage Dates (datetime)
+  - Lecture 243: Day 32 Goals: what we will make by the end of the day
+  - Lecture 244: A Note About the Next Lesson: Google SMTP Port
+  - Lecture 245: How to Send Emails with Python using SMTP
+  - Lecture 246: Working with the datetime Module
+  - Lecture 247: Challenge 1 - Send Motivational Quotes on Mondays via Email
+  - Lecture 248: Automated Birthday Wisher Project Challenge
+  - Lecture 249: Solution & Walkthrough for the Automated Birthday Wisher
+  - Lecture 250: Schedule your Birthday wisher as a Github Action
+  - Lecture 251: Optional (NOT FREE any more): Run Your Python Code in the Cloud!
+
+## Section 33: Day 33 - Intermediate+ API Endpoints & API Parameters - ISS Overhead Notifier
+  - Lecture 252: Day 33 Goals: what you will make by the end of the day
+  - Lecture 253: What are Application Programming Interfaces (APIs)?
+  - Lecture 254: API Endpoints and Making API Calls
+  - Lecture 255: Working with Responses: HTTP Codes, Exceptions & JSON Data
+  - Lecture 256: Challenge - Build a Kanye Quotes App using the Kanye Rest API
+  - Lecture 257: Understand API Parameters: Match Sunset Times with the Current Time
+  - Lecture 258: ISS Overhead Notifier Project - Challenge & Solution
+
+## Section 34: Day 34 - Intermediate+ API Practice - Creating a GUI Quiz App
+  - Lecture 259: Day 34 Goals: what you will make by the end of the day
+  - Lecture 260: Trivia Question API Challenge
+  - Lecture 261: Solution & Walkthrough for getting Trivia Questions
+  - Lecture 262: Unescaping HTML Entities
+  - Lecture 263: Class based Tkinter UI
+  - Lecture 264: Python Typing & Showing the Next Question in the GUI
+  - Lecture 265: Python Typing: Type Hints and Arrows ->
+  - Lecture 266: Check the Answer
+  - Lecture 267: Give Feedback to the Player, Keep Score and Fix the Bugs =)
+
+## Section 35: Day 35 - Intermediate+ Keys, Authentication & Environment Variables: Send SMS
+  - Lecture 268: Day 35 Goals: what you will make by the end of the day
+  - Lecture 269: What is API Authentication and Why Do We Need to Authenticate Ourselves?
+  - Lecture 270: Using API Keys to Authenticate and Get the Weather from OpenWeatherMap
+  - Lecture 271: Challenge - Check if it Will Rain in the Next 12 Hours
+  - Lecture 272: Sending SMS via the Twilio API
+  - Lecture 273: Can't use SMS? Try WhatsApp instead.
+  - Lecture 274: Optional: Use PythonAnywhere to Automate the Python Script
+  - Lecture 275: Understanding Environment Variables and Hiding API Keys
+  - Lecture 276: Use Github Actions (again) to automate the Rain Alert Python Script
+
+## Section 36: Day 36 - Intermediate+ Stock Trading News Alert Project
+  - Lecture 277: Day 36 Goals: what you will make by the end of the day
+  - Lecture 278: Choose Your Destiny!
+  - Lecture 279: Solution & Walkthrough for Step 1 - Check for Stock Price Movements
+  - Lecture 280: Solution & Walkthrough for Step 2 - Get the News Articles
+  - Lecture 281: Solution & Walkthrough for Step 3 - Send the SMS Messages
+
+## Section 37: Day 37 - Intermediate+ Habit Tracking Project: API Post Requests & Headers
+  - Lecture 282: Day 37 Goals: what you will make by the end of the day
+  - Lecture 283: HTTP Post Requests
+  - Lecture 284: Advanced Authentication using an HTTP Header
+  - Lecture 285: Challenge: Add a Pixel to the Habit Tracker using a Post Request
+  - Lecture 286: Autofilling today's date using strftime
+  - Lecture 287: How to use HTTP Put and Delete Requests
+
+## Section 38: Day 38 - Intermediate+ Workout Tracking Using Google Sheets
+  - Lecture 288: Day 38 Goals: what you will make by the end of the day
+  - Lecture 289: Step 1 - Setup API Credentials and Google Spreadsheet
+  - Lecture 290: Step 2 - Get Exercise Stats with Natural Language Queries
+  - Lecture 291: Step 3 - Setup Your Google Sheet with Sheety
+  - Lecture 292: Step 4 - Saving Data into Google Sheets
+  - Lecture 293: Step 5 - Authenticate Your Sheety API
+  - Lecture 294: Step 6 - Environment Variables
+
+## Section 39: Day 39 - Intermediate+ Capstone Part 1: Flight Deal Finder
+  - Lecture 295: Day 39 Goals: what you will make by the end of the day
+  - Lecture 296: Step 1 - Download the Starting Project and Register with SerpAPI
+  - Lecture 297: Step 2 - Use Sheety to Read Airport and Price Data
+  - Lecture 298: Step 3 - Get flights and prices for a single city
+  - Lecture 299: Step 4 - Parse the flight data and show the cheapest flight
+  - Lecture 300: Step 5 - Check all the flights in your sheet
+  - Lecture 301: Step 6 - Send a notification with Twilio
+
+## Section 40: Day 40 - Intermediate+ Capstone Part 2: Flight Club
+  - Lecture 302: Day 40 Goals: what you will make by the end of the day
+  - Lecture 303: Step 1 - Create a Sharable Form linked to your Sheet
+  - Lecture 304: Step 2 - Download the Starting Project
+  - Lecture 305: Step 3 - Destinations without Direct Flights
+  - Lecture 306: Step 4 - Retrieve your customer emails
+  - Lecture 307: Step 5 - Email all our customers
+
+## Section 41: Day 41 - Web Foundation - Introduction to HTML
+  - Lecture 308: How Does the Internet Actually Work?
+  - Lecture 309: How Do Websites Actually Work?
+  - Lecture 310: Download the Required Software
+  - Lecture 311: What is HTML?
+  - Lecture 312: HTML Heading Elements
+  - Lecture 313: HTML Paragraph Elements
+  - Lecture 314: Self Closing Tags
+  - Lecture 315: Day 41 Project - Movie Ranking
+
+## Section 42: Day 42 - Web Foundation - Intermediate HTML
+  - Lecture 316: HTML Boilerplate
+  - Lecture 317: The List Element
+  - Lecture 318: Nesting and Indentation
+  - Lecture 319: Anchor Elements
+  - Lecture 320: Image Elements
+  - Lecture 321: Day 42 Project - Birthday Invite Website
+
+## Section 43: Day 43 - Web Foundation - Introduction to CSS
+  - Lecture 322: Why do we need CSS?
+  - Lecture 323: How to add CSS
+  - Lecture 324: CSS Selectors
+  - Lecture 325: Day 43 Project - Colour Vocab Website
+
+## Section 44: Day 44 - Web Foundation - Intermediate CSS
+  - Lecture 326: CSS Colours
+  - Lecture 327: Font Properties
+  - Lecture 328: Inspecting CSS
+  - Lecture 329: The CSS Box Model - Margin, Padding and Border
+  - Lecture 330: Day 44 Project - Motivational Poster Website
+
+## Section 45: Day 45 - Intermediate+ Web Scraping with Beautiful Soup
+  - Lecture 331: Day 45 Goals: what you will make by the end of the day
+  - Lecture 332: Parsing HTML and Making Soup
+  - Lecture 333: Finding and Selecting Particular Elements with BeautifulSoup
+  - Lecture 334: Scraping a Live Website
+  - Lecture 335: Is Web Scraping Legal?
+  - Lecture 336: 100 Movies that You Must Watch
+
+## Section 46: Day 46 - Intermediate+ Create a Spotify Playlist using the Musical Time Machine
+  - Lecture 337: Day 46 Goals: what you will make by the end of the day
+  - Lecture 338: Step 1 - Scraping the Billboard Hot 100
+  - Lecture 339: Step 2 - Youtube Music - Re-use your Browser's Requests to Authenticate
+  - Lecture 340: Step 3 - Youtube Music - Create a Playlist
+  - Lecture 341: Step 4 - Youtube Music - Search and Add Songs to the Playlist
+  - Lecture 342: Step 2 - Spotify - Create an App & Authenticate
+  - Lecture 343: Step 3 - Spotify - Search for the Songs from Step 1
+  - Lecture 344: Step 4 - Spotify - Create and Add to your Playlist
+
+## Section 47: Day 47 - Intermediate+ Create an Automated Amazon Price Tracker
+  - Lecture 345: Day 47 Goals: what you will make by the end of the day
+  - Lecture 346: Step 1 - Updated Use BeautifulSoup to scrape the product price
+  - Lecture 347: Step 2 - Email alert when the price is below preset value
+  - Lecture 348: Step 3 - Add headers to your request
+  - Lecture 349: Step 4 - Scrape the live Amazon site
+
+## Section 48: Day 48 - Intermediate+ Selenium Webdriver Browser and Game Playing Bot
+  - Lecture 350: Day 48 Goals: what you will make by the end of the day
+  - Lecture 351: How to Install & Set Up Selenium
+  - Lecture 352: How to Find and Select Elements on a Website with Selenium
+  - Lecture 353: Challenge: Use Selenium to Scrape Website Data
+  - Lecture 354: Challenge: Use Selenium in a Blank Project & Scrape a Different Piece of Data
+  - Lecture 355: How to Automate Filling Out Forms and Clicking Buttons with Selenium
+  - Lecture 356: The Cookie Clicker Project
+  - Lecture 357: Challenge: Create an Automated Game Playing Bot
+
+## Section 49: Day 49 - Intermediate+ Automating your Exercise Routine at the Gym
+  - Lecture 358: Day 49 Goals: what you will make by the end of the day
+  - Lecture 359: Step 1: Setup, Chrome Profile, and Basic Navigation
+  - Lecture 360: Step 2: Automated Login
+  - Lecture 361: Step 3: Book the upcoming Tuesday class
+  - Lecture 362: Step 4: Check if a class is already booked
+  - Lecture 363: Step 5: Add counters to your script to provide a neat summary
+  - Lecture 364: Step 6: Class Booking - Book every Tuesday AND Thursday class
+  - Lecture 365: Step 7: Verify Class bookings on the "My Bookings" Page
+  - Lecture 366: Step 8: Time Travel Quality Assurance (QA)
+  - Lecture 367: Step 9: Add Resilience in case of Network Failures
+
+## Section 50: Day 50 - Intermediate+ Auto Tinder Swiping Bot
+  - Lecture 368: Day 50 Goals: what you will make by the end of the day
+  - Lecture 369: Step 1 - Setup your account on Tinder (or on Tindog)
+  - Lecture 370: Step 2 - Navigate to Login Page
+  - Lecture 371: Step 3 - Login with Facebook
+  - Lecture 372: Step 4 - Dismiss all requests
+  - Lecture 373: Step 5 - Hit Like!
+
+## Section 51: Day 51 - Intermediate+ Internet Speed X Complaint Bot
+  - Lecture 374: Day 51 Goals: what you will make by the end of the day
+  - Lecture 375: Step 1 - Setup Your Account on X (or on Y)
+  - Lecture 376: Step 2 - Create a Class
+  - Lecture 377: Step 3 - Get Internet Speeds
+  - Lecture 378: Step 4 - Building an X Bot to Tweet at your Internet Provider
+
+## Section 52: Day 52 - Intermediate+ Instagram Follower Bot
+  - Lecture 379: Day 52 Goals: what you will make by the end of the day
+  - Lecture 380: Step 1 - Get Your Instagram (or Share-a-Naan) Credentials
+  - Lecture 381: Step 2 - Create a Class
+  - Lecture 382: Step 3 - Login to Share-a-Naan (or Instagram)
+  - Lecture 383: Step 4 - Find the followers of the target account
+  - Lecture 384: Step 5 - Follow all the followers
+
+## Section 53: Day 53 - Intermediate+ Web Scraping Capstone - Data Entry Job Automation
+  - Lecture 385: Day 53 Goals: what you will make by the end of the day
+  - Lecture 386: Web Scraping and Data Entry Capstone Project Requirements
+  - Lecture 387: Hints & Solution
+
+## Section 54: Day 54 - Intermediate+ Introduction to Web Development with Flask
+  - Lecture 388: Understanding Backend Web Development with Python
+  - Lecture 389: Create your First Web Server with Flask
+  - Lecture 390: Understand the Command Line on Windows and Mac
+  - Lecture 391: __name__ and __main__ : Special Attributes built into Python
+  - Lecture 392: Python Functions as First Class Objects: Passing & Nesting Functions
+  - Lecture 393: Understanding Python Decorator Functions and the @ Syntax
+
+## Section 55: Day 55 - Intermediate+ HTML & URL Parsing in Flask and the Higher Lower Game
+  - Lecture 394: Day 55 Goals: what you will make by the end of the day
+  - Lecture 395: Working Flask URL Paths and the Flask Debugger
+  - Lecture 396: Rendering HTML Elements with Flask
+  - Lecture 397: Challenge: Use Python Decorators to Style HTML Tags
+  - Lecture 398: Advanced Decorators with *args and **kwargs
+  - Lecture 399: Final Project - Higher or Lower URLs
+
+## Section 56: Day 56 - Intermediate+ Rendering HTML/Static files and Using Website Templates
+  - Lecture 400: Day 56 Goals: what you will make by the end of the day
+  - Lecture 401: Rendering HTML Files with Flask
+  - Lecture 402: Serving Static Files using Flask
+  - Lecture 403: How to Use Website Templates to Speed Up Web Development
+  - Lecture 404: Final Project - Name Card Website Template
+  - Lecture 405: Solution and Walkthrough for the Name Card Final Project
+
+## Section 57: Day 57 - Intermediate+ Templating with Jinja in Flask Applications
+  - Lecture 406: Day 57 Goals: what you will make by the end of the day
+  - Lecture 407: Using Jinja to Produce Dynamic HTML Pages
+  - Lecture 408: Challenge: Combining Jinja Templating with APIs
+  - Lecture 409: Multiline Statements with Jinja
+  - Lecture 410: URL Building with Flask
+  - Lecture 411: Blog Capstone Project Part 1 - Templating
+
+## Section 58: Day 58 - Web Foundation Bootstrap
+  - Lecture 412: Day 58 Goals: What You'll Learn By the End of Today
+  - Lecture 413: What is Bootstrap?
+  - Lecture 414: Bootstrap Layout
+  - Lecture 415: Bootstrap Components
+  - Lecture 416: Day 58 Project - A Startup Website for TinDog
+
+## Section 59: Day 59 - Advanced - Blog Capstone Project Part 2 - Adding Styling
+  - Lecture 417: Day 59 Goals: What you'll make by the end of today
+  - Lecture 418: Step 1 - Download the starting project
+  - Lecture 419: Step 2 - Get the home page to work
+  - Lecture 420: Step 3 - Fix the header and footer
+  - Lecture 421: Step 4 - Using Jinja Include for Render Templates
+  - Lecture 422: Step 5 - Make the About and Contact Pages Work
+  - Lecture 423: Step 6 - Fetch and render the blog posts from an API
+  - Lecture 424: Step 7 - Rendering Individual Posts
+
+## Section 60: Day 60 - Advanced - Make POST Requests with Flask and HTML Forms
+  - Lecture 425: Day 60 goals - Make the Contact Form Work
+  - Lecture 426: HTML Forms Revision - Creating a Form from Scratch
+  - Lecture 427: Handle POST Requests with Flask Servers
+  - Lecture 428: POST Requests in Flask Solution
+  - Lecture 429: Getting the Contact Form to Work
+  - Lecture 430: Sending Email with smtplib
+
+## Section 61: Day 61 - Advanced - Building Advanced Forms with Flask-WTForms
+  - Lecture 431: Day 61 Goals: Building Advanced Forms
+  - Lecture 432: Installing Flask-WTF
+  - Lecture 433: Creating Forms with Flask-WTF
+  - Lecture 434: Code Improvements for Our WTForms
+  - Lecture 435: Adding Validation to Forms with Flask-WTF
+  - Lecture 436: Receiving Form Data with WTForms
+  - Lecture 437: Inheriting Templates Using Jinja2
+  - Lecture 438: Using Bootstrap-Flask as an Inherited Template
+  - Lecture 439: Bootstrap-Flask Supports WTForms
+
+## Section 62: Day 62 - Advanced - Flask, WTForms, Bootstrap and CSV - Coffee & Wifi Project
+  - Lecture 440: Download the Starting Project
+  - Lecture 441: Look at the Desired Final Product
+  - Lecture 442: Check Off Each Requirement
+
+## Section 63: Day 63 - Advanced - Databases with SQLite and SQLAlchemy
+  - Lecture 443: Day 63 Goals: Creating a Virtual Bookshelf
+  - Lecture 444: Download the Starting Project
+  - Lecture 445: Make the Website Work
+  - Lecture 446: What Happens When You Refresh the Server?
+  - Lecture 447: SQLite Databases
+  - Lecture 448: SQLAlchemy
+  - Lecture 449: CRUD Operations with SQLAlchemy
+  - Lecture 450: Build a SQLite Database into the Flask Website
+
+## Section 64: Day 64 - Advanced - My Top 10 Movies Website
+  - Lecture 451: Day 64 Goals: What We'll Build
+  - Lecture 452: Download the Starting Project
+  - Lecture 453: Requirement 1 - Be Able to View Movie List Items
+  - Lecture 454: Requirement 2 - Be Able to Edit a Movie's Rating and Review
+  - Lecture 455: Requirement 3 - Be Able to Delete Movies from the Database
+  - Lecture 456: Requirement 4 - Be Able to Add New Movies Via the Add Page
+  - Lecture 457: Requirement 5 - Be Able to Sort and Rank the Movies By Rating
+
+## Section 65: Day 65 - Web Design School - How to Create a Website that People will Love
+  - Lecture 458: Introduction to Web Design
+  - Lecture 459: Understanding Color Theory
+  - Lecture 460: Understanding Typography and How to Choose Fonts
+  - Lecture 461: Manage ATTENTION with effective User Interface (UI) Design
+  - Lecture 462: User Experience (UX) Design
+  - Lecture 463: Web Design in Practice - Let's apply what we've learnt!
+
+## Section 66: Day 66 - Advanced - Building Your Own API with RESTful Routing
+  - Lecture 464: Day 66 Goals: Build Your Own REST API Service
+  - Lecture 465: What is REST?
+  - Lecture 466: Download the Starting Project
+  - Lecture 467: HTTP GET - a Random Cafe
+  - Lecture 468: HTTP GET - All the Cafes
+  - Lecture 469: HTTP GET - Find a Cafe
+  - Lecture 470: Postman - The all in one API Testing Tool
+  - Lecture 471: HTTP POST - A New Cafe
+  - Lecture 472: HTTP PUT vs. PATCH
+  - Lecture 473: HTTP PATCH - A Cafe's Coffee Price
+  - Lecture 474: HTTP DELETE - A Cafe that's Closed
+  - Lecture 475: Build Documentation for Your API
+
+## Section 67: Day 67 - Advanced - Blog Capstone Project Part 3 - RESTful Routing
+  - Lecture 476: Day 67 Goals: Building a RESTful Blog with Editing!
+  - Lecture 477: Download the Starting Project
+  - Lecture 478: Requirement 1 - Be Able to GET Blog Post Items
+  - Lecture 479: Requirement 2 - Be Able to POST a New Blog Post
+  - Lecture 480: Requirement 3 - Be Able to Edit Existing Blog Posts
+  - Lecture 481: Requirement 4- Be Able DELETE Blog Posts
+
+## Section 68: Day 68 - Advanced - Authentication with Flask
+  - Lecture 482: Day 68 Goals - Login and Registering Users with Authentication
+  - Lecture 483: What is Authentication?
+  - Lecture 484: Download the Starting Project
+  - Lecture 485: Register New Users
+  - Lecture 486: Downloading Files
+  - Lecture 487: Encryption and Hashing
+  - Lecture 488: How to Hack Passwords 101
+  - Lecture 489: Salting Passwords
+  - Lecture 490: Hashing and Salting Passwords using Werkzeug
+  - Lecture 491: Authenticating Users with Flask-Login
+  - Lecture 492: Flask Flash Messages
+  - Lecture 493: Passing Authentication Status to Templates
+
+## Section 69: Day 69 - Advanced - Blog Capstone Project Part 4 - Adding Users
+  - Lecture 494: Day 69 Goals - Adding Users to Our Blog Project
+  - Lecture 495: Download the Starting Project
+  - Lecture 496: Requirement 1 - Register New Users
+  - Lecture 497: Requirement 2 - Login Registered Users
+  - Lecture 498: Requirement 3 - Protect Routes
+  - Lecture 499: Creating Relational Databases
+  - Lecture 500: Requirement 4 - Allow Any User to Add Comments to BlogPosts
+
+## Section 70: Day 70 - Advanced - Git, Github and Version Control
+  - Lecture 501: The Terminal - use either VS Code or PyCharm
+  - Lecture 502: Install Git Bash on Windows
+  - Lecture 503: Introduction to Version Control and Git
+  - Lecture 504: Version Control using Git and the Command Line
+  - Lecture 505: Github and Remote Repositories
+  - Lecture 506: Gitignore
+  - Lecture 507: Cloning
+  - Lecture 508: Branching and Merging
+  - Lecture 509: Optional Git Challenge
+  - Lecture 510: Forking and Pull Requests
+
+## Section 71: Day 71 - Advanced - Deploying Your Web Application
+  - Lecture 511: Day 71 Goals - Learn to Deploy Your Website
+  - Lecture 512: Add a .gitignore file (or download the starting files)
+  - Lecture 513: Use git to add version control to your project
+  - Lecture 514: Use environment variables to store sensitive information
+  - Lecture 515: Setup a WSGI server with gunicorn
+  - Lecture 516: Push to your remote on Github
+  - Lecture 517: Sign up to a hosting provider and create your web service
+  - Lecture 518: Upgrade SQLite Database to PostgreSQL
+
+## Section 72: Day 72 - Advanced - Data Exploration with Pandas: College Major v.s. Your Salary
+  - Lecture 519: Day 72 Goals: what you will make by the end of the day
+  - Lecture 520: Getting Set Up for Data Science
+  - Lecture 521: Upload the Data and Read the .csv File
+  - Lecture 522: Preliminary Data Exploration and Data Cleaning with Pandas
+  - Lecture 523: Accessing Columns and Individual Cells in a Dataframe
+  - Lecture 524: Solution: Highest and Lowest Earning Degrees
+  - Lecture 525: Sorting Values & Adding Columns: Majors with the Most Potential vs Lowest Risk
+  - Lecture 526: Solution: Degrees with the Highest Potential
+  - Lecture 527: Grouping and Pivoting Data with Pandas
+  - Lecture 528: Learning Points & Summary
+
+## Section 73: Day 73 - Advanced - Data Visualisation with Matplotlib: Programming Languages
+  - Lecture 529: Day 73 Goals: what you will make by the end of the day
+  - Lecture 530: Download and Open the Starter Notebook
+  - Lecture 531: Solution: Preliminary Data Exploration
+  - Lecture 532: Solution: Analysis by Programming Language
+  - Lecture 533: Data Cleaning: Working with Time Stamps
+  - Lecture 534: Data Manipulation: Pivoting DataFrames
+  - Lecture 535: Data Visualisation with Matplotlib
+  - Lecture 536: Multi-Line Charts with Matplotib
+  - Lecture 537: Smoothing out Time-Series Data
+  - Lecture 538: Learning Points & Summary
+
+## Section 74: Day 74 - Advanced - Aggregate & Merge Data with Pandas: Analyse the LEGO Dataset
+  - Lecture 539: Day 74 Goals: what you will make by the end of the day
+  - Lecture 540: Use HTML Markdown to Make Your Notebook Look Pretty
+  - Lecture 541: Solution: Exploring the LEGO Brick Colours
+  - Lecture 542: Find the Oldest and Largest LEGO Sets
+  - Lecture 543: Visualise the Number of Sets Published over Time
+  - Lecture 544: How to use the Pandas .agg() function
+  - Lecture 545: Superimposing Line Charts with Separate Axes
+  - Lecture 546: Scatter Plots: Average Number of Parts per LEGO Set
+  - Lecture 547: Relational Database Schemas: Primary and Foreign Keys
+  - Lecture 548: How to Merge DataFrames and Create Bar Charts
+  - Lecture 549: Learning Points & Summary
+
+## Section 75: Day 75 - Advanced - Google Trends Data: Resampling and Visualising Time Series
+  - Lecture 550: Day 75 Goals: what you will make by the end of the day
+  - Lecture 551: Data Exploration - Making Sense of Google Search Data
+  - Lecture 552: Data Cleaning - Resampling Time Series Data
+  - Lecture 553: Data Visualisation - Tesla Line Charts in Matplotlib
+  - Lecture 554: Using Locators and DateFormatters to generate Tick Marks on a Time Line
+  - Lecture 555: Data Visualisation - Bitcoin: Line Style and Markers
+  - Lecture 556: Data Visualisation - Unemployment: How to use Grids
+  - Lecture 557: Data Visualisation - Unemployment: The Effect of New Data
+  - Lecture 558: Learning Points & Summary
+
+## Section 76: Day 76 - Advanced - Beautiful Plotly Charts & Analysing the Android App Store
+  - Lecture 559: Day 76 Goals: what you will make by the end of the day
+  - Lecture 560: Data Cleaning: Removing NaN Values and Duplicates
+  - Lecture 561: Preliminary Exploration: The Highest Ratings, Most Reviews, and Largest Size
+  - Lecture 562: Data Visualisation with Plotly: Create Pie and Donut Charts
+  - Lecture 563: Numeric Type Conversions for the Installations & Price Data
+  - Lecture 564: Plotly Bar Charts & Scatter Plots: The Most Competitive & Popular App Categories
+  - Lecture 565: Extracting Nested Column Data using .stack()
+  - Lecture 566: Grouped Bar Charts and Box Plots with Plotly
+  - Lecture 567: Learning Points & Summary
+
+## Section 77: Day 77 - Advanced - Computation with NumPy and N-Dimensional Arrays
+  - Lecture 568: Day 77 Goals: what you will make by the end of the day
+  - Lecture 569: NumPy's ndarray - Incredible Power at Your Fingertips!
+  - Lecture 570: Generating and Manipulating ndarrays
+  - Lecture 571: Broadcasting, Scalars and Matrix Multiplication
+  - Lecture 572: Manipulating Images as ndarrays
+  - Lecture 573: Learning Points & Summary
+
+## Section 78: Day 78 - Advanced - Linear Regression and Data Visualisation with Seaborn
+  - Lecture 574: Day 78 Goals: what you will make by the end of the day
+  - Lecture 575: Explore and Clean the Data
+  - Lecture 576: Investigate the Films that had Zero Revenue
+  - Lecture 577: Filter on Multiple Conditions: International Films
+  - Lecture 578: Seaborn Data Visualisation: Bubble Charts
+  - Lecture 579: Floor Division: A Trick to Convert Years to Decades
+  - Lecture 580: Plotting Linear Regressions with Seaborn
+  - Lecture 581: Use scikit-learn to Run Your Own Regression
+  - Lecture 582: Learning Points & Summary
+
+## Section 79: Day 79 - Advanced - Analysing the Nobel Prize with Plotly, Matplotlib & Seaborn
+  - Lecture 583: Day 79 Goals: what you will make by the end of the day
+  - Lecture 584: Update Packages in Google Colab & Explore and Clean the Dataset
+  - Lecture 585: plotly Bar & Donut Charts: Analyse Prize Categories & Women Winning Prizes
+  - Lecture 586: Using Matplotlib to Visualise Trends over Time
+  - Lecture 587: A Choropleth Map and the Countries with the Most Prizes
+  - Lecture 588: Create Sunburst Charts for a Detailed Regional Breakdown of Research Locations
+  - Lecture 589: Unearthing Patterns in the Laureate Age at the Time of the Award
+  - Lecture 590: Learning Points & Summary
+
+## Section 80: Day 80 - Advanced - The Tragic Discovery of Handwashing: t-Tests & Distributions
+  - Lecture 591: Day 80 Goals: what you will make by the end of the day
+  - Lecture 592: Preliminary Data Exploration and Visualising Births & Deaths at Vienna Hospital
+  - Lecture 593: Analysing the Yearly Data Split By Clinic
+  - Lecture 594: The Effect of Handwashing
+  - Lecture 595: Visualising Distributions and Testing for Statistical Significance
+  - Lecture 596: Learning Points & Summary
+
+## Section 81: Day 81 - Advanced - Capstone Project  - Predict House Prices
+  - Lecture 597: Day 81 Goals: what you will make by the end of the day
+  - Lecture 598: Solution & Learning Points
+
+## Section 82: Day 82 - Professional Portfolio Project - [Python Scripting]
+  - Lecture 599: The Road to Becoming a Professional Developer
+
+## Section 83: Day 83 - Professional Portfolio Project - [Python Web Development]
+  - Lecture 600: Where are the Videos and the Solution Code?
+
+## Section 84: Day 84 - Professional Portfolio Project - [Python Scripting]
+
+## Section 85: Day 85 - Professional Portfolio Project - [GUI]
+
+## Section 86: Day 86 - Professional Portfolio Project - [GUI]
+
+## Section 87: Day 87 - Professional Portfolio Project - [Game]
+
+## Section 88: Day 88 - Professional Portfolio Project - [Web Development]
+
+## Section 89: Day 89 - Professional Portfolio Project - [Web Development]
+
+## Section 90: Day 90 - Professional Portfolio Project - [GUI Desktop App]
+
+## Section 91: Day 91 - Professional Portfolio Project - [HTTP Requests & APIs]
+
+## Section 92: Day 92 - Professional Portfolio Project - [Image Processing & Data Science]
+
+## Section 93: Day 93 - Professional Portfolio Project - [Web Scraping]
+
+## Section 94: Day 94 - Professional Portfolio Project - [GUI Automation]
+
+## Section 95: Day 95 - Professional Portfolio Project - [Game]
+
+## Section 96: Day 96 - Professional Portfolio Project - [HTTP Requests & APIs]
+
+## Section 97: Day 97 - Professional Portfolio Project - [Web Development]
+
+## Section 98: Day 98 - Professional Portfolio Project - [Python Automation]
+
+## Section 99: Day 99 - Professional Portfolio Project - [Data Science]
+
+## Section 100: Day 100 - Professional Portfolio Project - [Data Science]
+
+## Section 101: Final Stretch
+  - Lecture 601: Recording of our Live AMA (aka AAA - Ask Angela Anything)
+  - Lecture 602: Study With Me
+  - Lecture 603: Bonus Lecture: Check out my other courses
+
+## Section 102: Bonus Lecture: Succeed in the Age of AI
+  - Lecture 604: Bonus
